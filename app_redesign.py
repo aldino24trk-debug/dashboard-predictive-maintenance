@@ -481,7 +481,7 @@ with col4:
 # 8. Tabel Monitoring Log Sensor
 st.subheader("Top 15 Log Mesin dengan Beban Torsi Tertinggi (Hasil Filter)")
 st.caption("Prioritas pemantauan · Diurutkan berdasarkan status kegagalan dan beban torsi")
-top_df = df_filtered.sort_values(by=["machine_failure", "torque_nm"], ascending=False).head(15)
+top_df = df_filtered.sort_values(by="torque_nm", ascending=False).head(15)
 tampil_df = top_df[[
     "product_id", "machine_type", "air_temp_k", "process_temp_k",
     "rotational_speed_rpm", "torque_nm", "tool_wear_min", "wear_category", "status_mesin"
